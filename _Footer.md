@@ -1,1 +1,1 @@
-Copyright (c) <2021> <copyright Karthikeyan Shanmugam>
+Copyright (c) <2021> <Karthikeyan Shanmugam>
